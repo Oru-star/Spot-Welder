@@ -1,0 +1,8 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lcsc_footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/footprints.pretty") (options "") (descr "LCSC Manager imported footprints"))
+	(lib (name "Fuse_MIDI_Bolt_30mm_M5") (type "KiCad") (uri "${KIPRJMOD}/libs/Fuse_MIDI_Bolt_30mm_M5.pretty") (options "") (descr ""))
+	(lib (name "Custom_Fuses") (type "KiCad") (uri "${KIPRJMOD}/libs/Custom_Fuses.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/libs/Custom_Fuses.pretty/Library.pretty") (options "") (descr ""))
+	(lib (name "Custom_Fuses") (type "KiCad") (uri "${KIPRJMOD}/libs/Custom_Fuses.pretty/Custom_Fuses.pretty") (options "") (descr ""))
+)
