@@ -533,7 +533,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../../GERBERS/",
       "specctra_dsn": "",
       "step": "../../../CAD/Weld-module.step",
       "vrml": ""
