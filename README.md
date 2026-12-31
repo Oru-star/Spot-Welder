@@ -39,6 +39,18 @@ I designed a case around the electronics to keep the project together. Here's th
 
 ![Top view of the case](IMAGES/Top-View.png)
 
+## Assembly
+
+This is the planned assembly order for the design, not a verified build guide. The enclosure hardware, interconnects and firmware still need to be checked before building.
+
+**1. PCBs:** Use the [Gerbers](GERBERS/) for the main PCB and weld module, then populate them using the [BOM](BOM.csv) and KiCad files in [PCB](PCB/). Check component orientation and solder joints against the layouts and schematics.
+
+**2. Fit:** Dry-fit the boards and display in the enclosure using the views above. Check mounting, clearance and access to the connectors before securing the parts.
+
+**3. Connections:** Refer to the KiCad schematics and connector labels for the board, display, power and welding connections. Verify pinouts, polarity, insulation and cable ratings rather than relying on the renders for wiring.
+
+**4. Checks:** With power disconnected and capacitors discharged, inspect for solder bridges, shorts and wiring errors before applying power. The design and assembly need verification before use.
+
 ## Features
 
 | Part of the design | What it's for |
