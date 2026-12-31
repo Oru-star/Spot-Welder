@@ -139,18 +139,7 @@ The full BOM is included below and in [BOM.csv](BOM.csv). Each of the 99 populat
 | `R12` | 4.7R | `R_1206_3216Metric` | RC1206FR-7W4R7L / C859161 | $0.2139 | [DigiKey](https://www.digikey.in/en/products/detail/yageo/RC1206FR-7W4R7L/12698835) |
 | `U1` | UCC27524D | `SOIC-8_3.9x4.9mm_P1.27mm` | UCC27524D | $2.1300 | [TME](https://www.tme.com/in/en/details/ucc27524d/mosfet-igbt-drivers/texas-instruments/) |
 
-### PCB-only features (8)
 
-| Ref. | Board | Feature | Footprint | Reference |
-| --- | --- | --- | --- | --- |
-| `NT1` | Main controller / power PCB | PCB net-tie copper feature (not a separately purchased component) | `NetTie-2_SMD_Pad0.5mm` | [KiCad](https://kicad.github.io/footprints/NetTie.html) |
-| `F1` | MOSFET weld-module PCB | PCB mounting-hole pad labelled 100A (not a fuse or current rating) | `MountingHole_6.5mm_Pad` | [KiCad](https://kicad.github.io/footprints/MountingHole) |
-| `TP1` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
-| `TP2` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
-| `TP3` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
-| `TP4` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
-| `TP5` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
-| `TP6` | MOSFET weld-module PCB | PCB copper test pads (no discrete test-point part) | `TestPoint_Pad_D1.5mm` | [KiCad](https://kicad.github.io/footprints/TestPoint) |
 ### Project cost (USD)
 
 | Cost item | Amount |
